@@ -1,5 +1,11 @@
 # 中山大学毕业论文/设计 LaTeX 模板（本科/研究生）
 
+[SYSUThesis 模板合集](https://github.com/sysuthesis?tab=repositories) · [原仓库 marc-antoine233/sysuthesis](https://github.com/marc-antoine233/sysuthesis)
+
+**示例入口**　[main.tex](main.tex)。在 [sysusetup.tex](sysusetup.tex) 填写论文信息，参考 [sysuthesis-guide.tex](sysuthesis-guide.tex)。编译前请检查 `XITS Math` 是否可用。
+
+本仓库保留上游版本，属于非官方模板。提交前请核对所在学院和年级的格式要求。
+
 [![GitHub release](https://img.shields.io/github/release/1FCENdoge/sysuthesis/all.svg)](https://github.com/1FCENdoge/sysuthesis/releases/latest)
 [![GitHub commits](https://img.shields.io/github/commits-since/1FCENdoge/sysuthesis/latest.svg)](https://github.com/1FCENdoge/sysuthesis/commits/main/)
 [![Build](https://github.com/1FCENdoge/sysuthesis/actions/workflows/main.yml/badge.svg)](https://github.com/1FCENdoge/sysuthesis/actions/workflows/main.yml)
