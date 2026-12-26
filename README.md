@@ -6,6 +6,16 @@
 
 本仓库保留上游版本，属于非官方模板。提交前请核对所在学院和年级的格式要求。
 
+## 统一 Docker 编译
+
+在仓库根目录使用 Docker 和 POSIX shell（macOS、Linux 或 WSL）。首次运行会自动拉取[公共镜像](https://github.com/sysuthesis/texlive)。也可按镜像仓库的说明本地构建。
+
+```sh
+./build-docker
+```
+
+源码只读挂载，容器断网编译，成功后将 PDF 写入 `build/`。输出 `main.pdf`。镜像已包含 XITS Math。
+
 [![GitHub release](https://img.shields.io/github/release/1FCENdoge/sysuthesis/all.svg)](https://github.com/1FCENdoge/sysuthesis/releases/latest)
 [![GitHub commits](https://img.shields.io/github/commits-since/1FCENdoge/sysuthesis/latest.svg)](https://github.com/1FCENdoge/sysuthesis/commits/main/)
 [![Build](https://github.com/1FCENdoge/sysuthesis/actions/workflows/main.yml/badge.svg)](https://github.com/1FCENdoge/sysuthesis/actions/workflows/main.yml)
